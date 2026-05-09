@@ -1,0 +1,50 @@
+.dashboard {
+  padding: 25px;
+  font-family: Arial;
+  background: #f4f6f9;
+  min-height: 100vh;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+th {
+  background: #1f2937;
+  color: white;
+  padding: 12px;
+}
+
+td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+  background: #f9fafb;
+}
+
+.red {
+  background: #ef4444;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+
+.green {
+  background: #22c55e;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+}

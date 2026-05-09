@@ -1,0 +1,14 @@
+<h2>Employee Prediction</h2>
+
+<input [(ngModel)]="formData.Age" placeholder="Age">
+
+<input [(ngModel)]="formData.MonthlyIncome" placeholder="Monthly Income">
+
+<input [(ngModel)]="formData.OverTime" placeholder="OverTime (Yes/No)">
+
+<button (click)="predict()">Predict</button>
+
+<div *ngIf="result">
+  <h3>Result: {{result.label}}</h3>
+  <p>Probability: {{result.probability}}</p>
+</div>

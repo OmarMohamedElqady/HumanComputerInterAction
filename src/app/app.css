@@ -1,0 +1,15 @@
+body{
+  margin:0;
+  font-family:Arial;
+  background:#f3f4f6;
+}
+
+.layout{
+  display:flex;
+}
+
+.content{
+  margin-left:250px;
+  width:100%;
+  padding:20px;
+}

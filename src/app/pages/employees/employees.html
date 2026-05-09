@@ -1,0 +1,21 @@
+<table border="1" width="100%">
+  <thead>
+    <tr>
+      <th>Age</th>
+      <th>Department</th>
+      <th>Income</th>
+      <th>OverTime</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr *ngFor="let emp of employees">
+      <td>{{ emp.Age }}</td>
+      <td>{{ emp.Department }}</td>
+      <td>{{ emp.MonthlyIncome }}</td>
+      <td>{{ emp.OverTime }}</td>
+      <td>{{ emp.Status }}</td>
+    </tr>
+  </tbody>
+</table>
